@@ -1,227 +1,333 @@
-# Space Habitat Designer 🚀
+# 🚀 Space Habitat Designer
 
-An advanced visual tool for designing and validating space habitats for lunar, Mars, and deep space missions. Built with NASA guidelines and real space habitat requirements.
+> **An advanced visual tool for designing, validating, and optimizing space habitats for Lunar, Martian, orbital, and deep-space missions using real NASA-inspired habitat design principles.**
 
-## Features
-
-### 🏗️ **Habitat Configuration**
-- **Multiple Shapes**: Cylindrical, spherical, toroidal, inflatable, and modular designs
-- **Mission Planning**: Configure crew size, mission duration, destination, and launch vehicle constraints
-- **Real Constraints**: Payload fairing limitations from Falcon Heavy, SLS, Starship, and custom vehicles
-- **Multi-level Support**: Design habitats with multiple floors for optimal space utilization
-
-### 🏠 **Comprehensive Module Library**
-- **14 Module Types**: Sleep quarters, food prep, medical bay, exercise area, storage, hygiene, workstation, recreation, airlock, life support, communication, maintenance, laboratory, and greenhouse
-- **NASA Guidelines**: Each module includes real NASA volume requirements and design specifications
-- **Smart Categories**: Filter modules by essential, living, work, or technical categories
-- **Search Functionality**: Quickly find modules by name or description
-
-### 🎯 **Advanced Validation System**
-- **NASA Compliance**: Real-time scoring based on official NASA habitat guidelines
-- **Zoning Rules**: Automatic validation of module adjacency requirements (e.g., exercise near hygiene, sleep away from noisy areas)
-- **Launch Constraints**: Verify habitat fits within selected launch vehicle payload limits
-- **Crew Requirements**: Ensure adequate volume and facilities for specified crew size
-
-### 🌌 **Interactive 3D Environment**
-- **Real-time 3D Visualization**: Built with React Three Fiber for smooth 3D interaction
-- **Drag & Drop**: Intuitive module placement with collision detection
-- **Constraint Enforcement**: Modules automatically snap to valid positions within habitat bounds
-- **Visual Feedback**: Color-coded validation indicators and real-time compliance scoring
-
-### 📊 **Comprehensive Analytics**
-- **Usage Statistics**: Track volume utilization, crew density, and space efficiency
-- **Compliance Dashboard**: Monitor adherence to NASA guidelines with detailed breakdowns
-- **Zone Analysis**: Visualize distribution across quiet, active, wet, clean, technical, and social zones
-- **Export Capabilities**: Save designs as JSON for sharing and collaboration
-
-### 🎮 **User Experience**
-- **Quick Start Guide**: Interactive tutorial for new users
-- **Preset Configurations**: Pre-built templates for lunar base, Mars transit, and Mars surface missions
-- **Keyboard Shortcuts**: Delete key to remove modules, Escape to close modals
-- **Responsive Design**: Works on desktop and tablet devices
-
-## Technology Stack
-
-- **Frontend**: Next.js 15, React 19, TypeScript
-- **3D Graphics**: React Three Fiber, Three.js
-- **Styling**: Tailwind CSS
-- **State Management**: React Context API
-- **Build Tool**: Next.js with TypeScript support
-
-## Getting Started
-
-### Prerequisites
-- Node.js 18+ 
-- npm or yarn
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd space-habitat-designer
-   ```
-
-2. **Install dependencies**
-   ```bash
-   cd frontend
-   npm install
-   ```
-
-3. **Start development server**
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in browser**
-   Navigate to `http://localhost:3000`
-
-## Usage Guide
-
-### 1. **Mission Planning**
-- Set crew size (1-12 members)
-- Choose mission duration (30-1000 days)
-- Select destination (Moon, Mars, Transit, Orbit)
-- Pick launch vehicle (affects size constraints)
-
-### 2. **Habitat Design**
-- Choose habitat shape based on mission requirements
-- Adjust radius and height within launch vehicle limits
-- Consider multi-level designs for larger crews
-
-### 3. **Module Placement**
-- Browse module library by category
-- Click modules to add them to the 3D space
-- Drag modules to reposition them
-- Follow validation feedback for optimal placement
-
-### 4. **Validation & Optimization**
-- Monitor NASA compliance score (aim for 80%+)
-- Address validation warnings in real-time
-- Ensure proper zoning (quiet areas away from noisy ones)
-- Verify adequate volume per crew member
-
-### 5. **Export & Share**
-- Export design as JSON file
-- Share with community for feedback
-- Load preset configurations for quick starts
-
-## NASA Guidelines Implemented
-
-### **Volume Requirements (per crew member)**
-- **Sleep**: 2.5-4.0 m³ minimum
-- **Food Preparation**: 1.0-2.0 m³
-- **Hygiene**: 0.5-1.0 m³
-- **Exercise**: 3.0-5.0 m³
-- **Workstation**: 1.0-2.0 m³
-- **Recreation**: 1.5-3.0 m³
-- **Medical**: 2.0-4.0 m³
-- **Storage**: 0.8-1.5 m³
-- **Total Habitable**: 25-50 m³ minimum
-
-### **Zoning Best Practices**
-- **Quiet Zones**: Sleep and work areas isolated from noise
-- **Active Zones**: Exercise and recreation with good ventilation
-- **Wet Zones**: Hygiene facilities with proper waste management
-- **Clean Zones**: Medical and food areas separated from contamination
-- **Technical Zones**: Life support and maintenance accessible but isolated
-- **Social Zones**: Recreation areas centrally located for crew interaction
-
-### **Adjacency Rules**
-- Exercise areas near hygiene facilities
-- Food preparation near storage areas
-- Sleep quarters away from noisy equipment
-- Medical bay in clean, isolated location
-- Life support systems accessible but separated from living areas
-
-## Module Specifications
-
-Each module includes detailed specifications:
-- **Physical dimensions** and volume
-- **Crew capacity** and volume requirements
-- **Zone classification** and noise levels
-- **Adjacency requirements** and restrictions
-- **NASA guidelines** and design rationale
-
-## Launch Vehicle Constraints
-
-### **Falcon Heavy**
-- Max Diameter: 5.2m
-- Max Length: 13.1m
-- Max Mass: 63,800 kg
-
-### **Space Launch System (SLS)**
-- Max Diameter: 8.4m
-- Max Length: 19.1m
-- Max Mass: 95,000 kg
-
-### **SpaceX Starship**
-- Max Diameter: 9.0m
-- Max Length: 18.0m
-- Max Mass: 150,000 kg
-
-## Educational Value
-
-This tool serves multiple educational purposes:
-
-### **For Students**
-- Learn about space habitat design challenges
-- Understand NASA requirements and constraints
-- Explore different mission scenarios
-- Practice 3D design and spatial reasoning
-
-### **For Educators**
-- Demonstrate real-world engineering constraints
-- Teach systems thinking and optimization
-- Explore human factors in space exploration
-- Connect STEM concepts to space missions
-
-### **For Professionals**
-- Rapid prototyping of habitat concepts
-- Validation against NASA standards
-- Collaboration and design sharing
-- Mission planning and feasibility studies
-
-## Future Enhancements
-
-### **Planned Features**
-- **Advanced Physics**: Artificial gravity simulation for rotating habitats
-- **Environmental Systems**: Detailed life support and power calculations
-- **Mission Scenarios**: Specific challenges for different destinations
-- **Collaborative Design**: Real-time multi-user editing
-- **VR/AR Support**: Immersive habitat walkthroughs
-- **Advanced Analytics**: Detailed crew workflow analysis
-
-### **Integration Possibilities**
-- **NASA APIs**: Real mission data and constraints
-- **CAD Export**: Integration with professional design tools
-- **Simulation**: Crew behavior and system performance modeling
-- **Community Features**: Design sharing and rating system
-
-## Contributing
-
-We welcome contributions! Areas where help is needed:
-
-- **New Module Types**: Additional habitat components
-- **Validation Rules**: More sophisticated NASA guideline checking
-- **3D Improvements**: Better graphics and interactions
-- **Educational Content**: Tutorials and learning materials
-- **Accessibility**: Making the tool usable for all users
-
-## License
-
-This project is open source and available under the MIT License.
-
-## Acknowledgments
-
-- **NASA**: For habitat design guidelines and research
-- **Space Agencies**: ESA, JAXA, and others for habitat concepts
-- **Research Community**: Academic papers on space habitat design
-- **Open Source**: React Three Fiber, Next.js, and other amazing tools
+![Next.js](https://img.shields.io/badge/Next.js-15-black)
+![React](https://img.shields.io/badge/React-19-61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)
+![Three.js](https://img.shields.io/badge/Three.js-3D-black)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
-**Ready to design the future of space exploration? Start building your space habitat today!** 🌌
+## 🌌 Overview
 
-For questions, suggestions, or contributions, please open an issue or submit a pull request.#   S p a c e V a s t u  
- 
+Space Habitat Designer is an interactive 3D application that enables students, researchers, engineers, and space enthusiasts to design realistic habitats for future space missions.
+
+The application combines **NASA-inspired habitat design guidelines**, launch vehicle constraints, and human-centered engineering principles into an intuitive drag-and-drop environment. Users can create habitat layouts, validate mission requirements, optimize module placement, and visualize designs in real time.
+
+---
+
+## ✨ Features
+
+### 🏗 Habitat Configuration
+
+* Design cylindrical, spherical, toroidal, inflatable, and modular habitats
+* Configure crew size, mission duration, and destination
+* Apply launch vehicle payload constraints
+* Support for multi-level habitat layouts
+
+### 🏠 Comprehensive Module Library
+
+Includes **14 habitat modules**, including:
+
+* Sleep Quarters
+* Food Preparation
+* Medical Bay
+* Exercise Area
+* Storage
+* Hygiene
+* Workstation
+* Recreation
+* Airlock
+* Life Support
+* Communication
+* Maintenance
+* Laboratory
+* Greenhouse
+
+Each module contains:
+
+* Physical dimensions
+* Volume requirements
+* Crew capacity
+* Zone classification
+* Noise level
+* NASA-inspired recommendations
+* Adjacency constraints
+
+### ✅ Intelligent Validation
+
+* NASA guideline compliance scoring
+* Module adjacency validation
+* Launch vehicle compatibility checks
+* Crew volume calculations
+* Habitat zoning validation
+* Real-time design feedback
+
+### 🌍 Interactive 3D Environment
+
+* Built using React Three Fiber
+* Drag-and-drop module placement
+* Collision detection
+* Automatic snapping
+* Real-time validation indicators
+
+### 📊 Analytics Dashboard
+
+Monitor:
+
+* Space utilization
+* Crew density
+* Habitat efficiency
+* NASA compliance score
+* Zone distribution
+* Validation warnings
+
+### 📤 Export & Sharing
+
+* Export designs as JSON
+* Import saved habitats
+* Load predefined mission templates
+
+---
+
+## 🚀 Technology Stack
+
+| Category         | Technology                   |
+| ---------------- | ---------------------------- |
+| Framework        | Next.js 15                   |
+| UI               | React 19                     |
+| Language         | TypeScript                   |
+| Styling          | Tailwind CSS                 |
+| 3D Graphics      | React Three Fiber + Three.js |
+| State Management | React Context API            |
+
+---
+
+## 📦 Installation
+
+### Prerequisites
+
+* Node.js 18+
+* npm or Yarn
+
+### Clone Repository
+
+```bash
+git clone https://github.com/<your-username>/space-habitat-designer.git
+cd space-habitat-designer
+```
+
+### Install Dependencies
+
+```bash
+cd frontend
+npm install
+```
+
+### Run Development Server
+
+```bash
+npm run dev
+```
+
+Open:
+
+```
+http://localhost:3000
+```
+
+---
+
+## 🛰 Usage
+
+### 1. Configure Mission
+
+* Crew size (1–12)
+* Mission duration (30–1000 days)
+* Destination
+* Launch vehicle
+
+### 2. Design Habitat
+
+Choose:
+
+* Shape
+* Radius
+* Height
+* Number of levels
+
+### 3. Add Modules
+
+* Browse module library
+* Drag modules into habitat
+* Reposition as needed
+* Resolve validation warnings
+
+### 4. Optimize
+
+Aim for:
+
+* 80%+ NASA compliance
+* Proper zoning
+* Adequate crew volume
+* Correct module adjacency
+
+### 5. Export
+
+Save your habitat design as JSON for future editing or sharing.
+
+---
+
+# 📖 NASA-Inspired Habitat Guidelines
+
+## Minimum Volume Requirements
+
+| Module                 | Recommended Volume       |
+| ---------------------- | ------------------------ |
+| Sleep                  | 2.5–4.0 m³               |
+| Food Prep              | 1.0–2.0 m³               |
+| Hygiene                | 0.5–1.0 m³               |
+| Exercise               | 3.0–5.0 m³               |
+| Workstation            | 1.0–2.0 m³               |
+| Recreation             | 1.5–3.0 m³               |
+| Medical                | 2.0–4.0 m³               |
+| Storage                | 0.8–1.5 m³               |
+| Total Habitable Volume | 25–50 m³ per crew member |
+
+---
+
+## Habitat Zoning
+
+### Quiet Zone
+
+* Sleep Quarters
+* Workstations
+
+### Active Zone
+
+* Exercise
+* Recreation
+
+### Wet Zone
+
+* Hygiene
+
+### Clean Zone
+
+* Medical
+* Food Preparation
+
+### Technical Zone
+
+* Life Support
+* Maintenance
+
+### Social Zone
+
+* Recreation
+* Dining
+
+---
+
+## Recommended Adjacency
+
+* Exercise → Hygiene
+* Food Preparation → Storage
+* Sleep → Away from noisy equipment
+* Medical → Clean & isolated
+* Life Support → Accessible but separated
+
+---
+
+# 🚀 Launch Vehicle Constraints
+
+| Launch Vehicle  | Diameter | Length | Payload    |
+| --------------- | -------- | ------ | ---------- |
+| Falcon Heavy    | 5.2 m    | 13.1 m | 63,800 kg  |
+| NASA SLS        | 8.4 m    | 19.1 m | 95,000 kg  |
+| SpaceX Starship | 9.0 m    | 18.0 m | 150,000 kg |
+
+---
+
+# 🎓 Educational Applications
+
+### Students
+
+* Learn space habitat engineering
+* Understand NASA-inspired constraints
+* Explore mission planning
+* Practice spatial design
+
+### Educators
+
+* Demonstrate engineering trade-offs
+* Teach systems thinking
+* Introduce human factors in space
+
+### Researchers
+
+* Prototype habitat concepts
+* Validate layout decisions
+* Share and compare designs
+
+---
+
+# 🔮 Future Enhancements
+
+* Artificial gravity simulation
+* Life support system calculations
+* Environmental control analysis
+* Crew workflow simulation
+* Real-time collaboration
+* VR/AR habitat walkthroughs
+* CAD export
+* NASA API integration
+* Mission scenario simulations
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+Possible contribution areas include:
+
+* New habitat modules
+* Improved validation rules
+* Enhanced 3D interactions
+* Performance optimizations
+* Accessibility improvements
+* Documentation
+* Educational resources
+
+Please fork the repository, create a feature branch, and submit a pull request.
+
+---
+
+# 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+# 🙏 Acknowledgments
+
+Special thanks to:
+
+* NASA habitat research and publicly available design guidelines
+* ESA, JAXA, and other international space agencies
+* React Three Fiber
+* Three.js
+* Next.js
+* Tailwind CSS
+* Open-source contributors
+
+---
+
+## 🌠 Build the Future of Human Space Exploration
+
+Design realistic habitats, validate engineering decisions, and explore the challenges of living beyond Earth.
+
+**If you found this project useful, consider giving it a ⭐ on GitHub!**
